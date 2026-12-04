@@ -10,7 +10,7 @@
 	"location": "brazilsouth",
 	"identity": {
 		"type": "SystemAssigned",
-		"principalId": "12fb0aae-a0b7-4e50-ad68-b584375b0fd6",
+		"principalId": "8cfb3f16-01f1-4b16-ac9f-b03f15d82588",
 		"tenantId": "cc28633f-12b8-46cb-bc15-951dae239b4d"
 	}
 }
